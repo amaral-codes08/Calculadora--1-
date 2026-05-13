@@ -1,0 +1,17 @@
+body{
+    background-color: rgb(241, 238, 20);
+}
+.Calculadora{
+color: rgb(10, 7, 216);
+background-color: rgba(7, 52, 199, 0.568);
+border-radius: 15px;
+border: 2px solid  rgb(217, 224, 241);
+text-align: center;
+margin-right: 650px;
+margin-left: 650px;
+font-size: 50px;
+font-family: Georgia, 'Times New Roman', Times, serif;
+padding-bottom: 30px;
+padding-top: 30px;
+
+}
